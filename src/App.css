@@ -1,0 +1,16 @@
+.main-container {
+    display: flex;
+    padding-right: 32px;
+}
+
+.products-container {
+    display: flex;
+    gap: 32px;
+    padding: 0 32px 0 32px;
+}
+
+@media (max-width: 1024px) {
+    .products-container {
+        flex-direction: column;
+    }
+}
