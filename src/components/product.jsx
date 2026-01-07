@@ -1,5 +1,5 @@
 
-function Product(props) { // props beinhaltet, aus was Produkt besteht
+function Product(props) { // props beinhaltet alles aus was Produkt besteht
     return (
         <div className="card" >
             <img src={props.img} className="card-img-top" alt="..." />
